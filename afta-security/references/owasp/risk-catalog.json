@@ -1,0 +1,176 @@
+[
+  {
+    "id": "owasp-web",
+    "version": "2025",
+    "source": "https://top10.owasp.org/2025/",
+    "kind": "risk_screening",
+    "controls": [
+      {
+        "id": "A01:2025",
+        "title": "Access boundaries",
+        "question": "Review object and function authorization, server-side checks and outbound request restrictions; test attempts across identities."
+      },
+      {
+        "id": "A02:2025",
+        "title": "Configuration",
+        "question": "Compare secure defaults and actual deployment; inspect debug surfaces and permissions."
+      },
+      {
+        "id": "A03:2025",
+        "title": "Dependency and build provenance",
+        "question": "Inventory third-party packages, build inputs, artifact provenance and update processes."
+      },
+      {
+        "id": "A04:2025",
+        "title": "Cryptography",
+        "question": "Inspect sensitive-data flows, key lifecycle, transport security and algorithm settings."
+      },
+      {
+        "id": "A05:2025",
+        "title": "Untrusted input",
+        "question": "Trace inputs to interpreters; verify parameterization and contextual encoding."
+      },
+      {
+        "id": "A06:2025",
+        "title": "Design risks",
+        "question": "Inspect data flows and abuse cases, security decisions and requirements."
+      },
+      {
+        "id": "A07:2025",
+        "title": "Identity verification",
+        "question": "Review login, recovery, session lifecycle and abuse protection."
+      },
+      {
+        "id": "A08:2025",
+        "title": "Integrity of artifacts and data",
+        "question": "Check signature or integrity verification before loading executable or trusted content."
+      },
+      {
+        "id": "A09:2025",
+        "title": "Security observation",
+        "question": "Check audit events, redaction, alert delivery, protection and incident response."
+      },
+      {
+        "id": "A10:2025",
+        "title": "Failure handling",
+        "question": "Verify errors, timeouts and partial failures do not bypass policy or leak sensitive data."
+      }
+    ]
+  },
+  {
+    "id": "owasp-llm",
+    "version": "2026",
+    "source": "https://github.com/GenAI-Security-Project/GenAI-LLM-Top10/tree/main/2026/final",
+    "kind": "risk_screening",
+    "controls": [
+      {
+        "id": "LLM01:2026",
+        "title": "Prompt manipulation",
+        "question": "Verify user and retrieved content cannot confer authority; test instruction/data boundary and tool gating."
+      },
+      {
+        "id": "LLM02:2026",
+        "title": "Sensitive data exposure",
+        "question": "Trace prompts, output, logs, retention and third-party transfer; enforce access and minimization."
+      },
+      {
+        "id": "LLM03:2026",
+        "title": "Excessive model-driven actions",
+        "question": "Check independent authorization, scoped tool permissions and approval for side effects."
+      },
+      {
+        "id": "LLM04:2026",
+        "title": "Model and dependency provenance",
+        "question": "Review model artifacts, libraries, connectors and provider trust."
+      },
+      {
+        "id": "LLM05:2026",
+        "title": "Data/model integrity",
+        "question": "Review training, tuning, retrieval and model-loading integrity and provenance."
+      },
+      {
+        "id": "LLM06:2026",
+        "title": "Resource consumption",
+        "question": "Bound token, time, cost, retry, and concurrency budgets."
+      },
+      {
+        "id": "LLM07:2026",
+        "title": "Unreliable generated information",
+        "question": "Require trusted evidence or human verification before consequential use."
+      },
+      {
+        "id": "LLM08:2026",
+        "title": "Hidden context exposure",
+        "question": "Avoid secrets in hidden prompts and check context isolation and leakage handling."
+      },
+      {
+        "id": "LLM09:2026",
+        "title": "Retrieval and embeddings",
+        "question": "Check tenant isolation, access filtering and retrieved content provenance."
+      },
+      {
+        "id": "LLM10:2026",
+        "title": "Unsafe downstream output",
+        "question": "Treat output as data; validate schema and sanitize before interpreters or executable contexts."
+      }
+    ]
+  },
+  {
+    "id": "owasp-agentic",
+    "version": "2026",
+    "source": "https://genai.owasp.org/top-10-for-agentic-applications-2026/",
+    "kind": "risk_screening",
+    "controls": [
+      {
+        "id": "ASI01:2026",
+        "title": "Manipulated objectives",
+        "question": "Keep task goals and authorized policy independent of untrusted instructions."
+      },
+      {
+        "id": "ASI02:2026",
+        "title": "Tool misuse",
+        "question": "Validate tool metadata and inputs, constrain capabilities and check policy on every call."
+      },
+      {
+        "id": "ASI03:2026",
+        "title": "Identity and delegated permissions",
+        "question": "Check caller authentication, grant scope, lifetime, revocation and no privilege amplification."
+      },
+      {
+        "id": "ASI04:2026",
+        "title": "Agent supply chain",
+        "question": "Review registries, packages, models and tools for provenance and controlled updates."
+      },
+      {
+        "id": "ASI05:2026",
+        "title": "Unexpected execution",
+        "question": "Isolate executing tools, restrict filesystem/network privileges and review code execution paths."
+      },
+      {
+        "id": "ASI06:2026",
+        "title": "Poisoned context and memory",
+        "question": "Check provenance, access, integrity and retention for persistent state and context."
+      },
+      {
+        "id": "ASI07:2026",
+        "title": "Agent communication",
+        "question": "Authenticate delegation and validate messages, grants, recipient and purpose."
+      },
+      {
+        "id": "ASI08:2026",
+        "title": "Cascading faults",
+        "question": "Bound retries and propagation; test failure isolation, cancellation and recovery."
+      },
+      {
+        "id": "ASI09:2026",
+        "title": "Misplaced human trust",
+        "question": "Present exact operation, risks and results; require meaningful confirmation for sensitive effects."
+      },
+      {
+        "id": "ASI10:2026",
+        "title": "Compromised or deviating agents",
+        "question": "Monitor authorized behavior and provide containment, revocation and audit mechanisms."
+      }
+    ]
+  }
+]

@@ -1,6 +1,6 @@
 # Baseline provenance and limitations
 
-Package version: 1.1.0. Supplied document version: 1.9. The original Persian title is «سند الزامات امنیتی برنامه‌های کاربردی تحت شبکه» (Security Requirements for Network Applications). The document states that it is based on version 1.1 of the network application protection profile. This package was built from a user-supplied document; its authenticity, current validity, and status as the latest version have not been independently verified. Assessments reference this supplied baseline.
+AFTA catalog baseline package version: 1.1.0 (retained for report compatibility). Supplied document version: 1.9. The original Persian title is «سند الزامات امنیتی برنامه‌های کاربردی تحت شبکه» (Security Requirements for Network Applications). The document states that it is based on version 1.1 of the network application protection profile. This package was built from a user-supplied document; its authenticity, current validity, and status as the latest version have not been independently verified. Assessments reference this supplied baseline.
 
 The input, `QuestAfta.V1.9.docx`, was a populated form. The product introduction, answers, implementation explanations, and selection marks were excluded. Requirement cells, selection instructions, and general options were preserved. The original Word document is not distributed. Its SHA-256 fingerprint in `catalog.json` can be used to identify the input file. Do not assume permission to redistribute the source text publicly.
 

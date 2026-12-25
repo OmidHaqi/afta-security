@@ -1,4 +1,4 @@
 interface:
   display_name: "AFTA Security Review"
-  short_description: "Develop and review projects against AFTA v1.9"
-  default_prompt: "Use $afta-security to review this project against the AFTA checklist and report evidence, gaps, and recommended actions for each requirement."
+  short_description: "Review AFTA, OWASP and threat models"
+  default_prompt: "Use $afta-security to identify applicable security profiles, model threats, and review scoped controls with evidence and prioritized remediations."
