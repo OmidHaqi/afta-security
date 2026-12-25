@@ -1,6 +1,6 @@
 # Install and use the AFTA Security Skill
 
-Package version: **1.1.0**. Source checklist version: **1.9**.
+Package version: **2.0.0**. AFTA checklist: **1.9** (unchanged catalog baseline 1.1.0).
 
 A shared skill for **Claude Code, GitHub Copilot, Cursor, and Codex**, with 79 main requirements and 307 detail and option rows. Previous product answers and selections are excluded.
 
@@ -169,6 +169,10 @@ py -3 "$HOME/.agents/skills/afta-security/scripts/afta.py" render afta-report.js
 ```
 
 For individual-agent or project installations, adjust the script path using the locations table. Every requirement starts as `needs_review`. The helper does not scan code. Validation checks report structure and required information; evidence accuracy and sufficiency require review. Existing report files are never overwritten.
+
+## Multi-profile security review
+
+Use the same skill name and install commands. Existing AFTA-only requests and report commands are unchanged. For combined reviews, see [multi-profile instructions](afta-security/references/profiles.md) and [usage examples](README.md#multi-profile-review). The optional `scripts/security.py` helper is separate from the legacy `afta.py` helper. AFTA report fingerprints remain stable.
 
 ## Baseline and maintenance
 
